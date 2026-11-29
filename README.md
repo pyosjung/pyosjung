@@ -8,9 +8,9 @@
 
 | 프로젝트 | 내용 | 내가 한 일 |
 | --- | --- | --- |
-| **[FactoryEye](https://github.com/sleeping-6eauty/BS-SCADA)**<br>2026.05 · 4인 | 자동차 차체 공정 설비 관제 시스템 | 알람 관리 API, RAG·LLM 기반 알람 분석 메일 자동화 |
-| **[Auto BOM Inventory](https://github.com/sleeping-6eauty/auto-bom-inventory)**<br>2026.04 · 4인 | BOM 기반 자재·재고 관리 시스템 | 요구사항 분석, 자재 관리 화면·API, 가격·재고 테이블 설계 |
-| **[Digital Twin](https://github.com/sleeping-6eauty/Digital-Twin-Project)**<br>2026.06 · 4인 · 팀장 | UE5 차체 공정 디지털트윈 | PM, 공정 흐름 로직, 로봇 애니메이션, MQTT 이벤트 연동 |
+| **[FactoryEye](https://github.com/sleeping-6eauty/BS-SCADA)**<br>2026.05 · 4인 | 자동차 차체 공정 설비 관제 시스템 | 알람 관리 API 및 RAG·LLM 기반 분석 메일 자동화 개발 |
+| **[Auto BOM Inventory](https://github.com/sleeping-6eauty/auto-bom-inventory)**<br>2026.04 · 4인 | BOM 기반 자재·재고 관리 시스템 | 요구사항 분석, 가격·재고 DB 설계 및 자재 관리 화면·API 개발 |
+| **[Digital Twin](https://github.com/sleeping-6eauty/Digital-Twin-Project)**<br>2026.06 · 4인 · 팀장(PM) | UE5 차체 공정 디지털트윈 | 공정 흐름 로직 설계, UE5 로봇 애니메이션 및 MQTT 연동 개발 |
 
 ### FactoryEye
 - 건강 점수가 기준보다 낮은 알람을 주기적으로 찾아 담당자에게 분석 메일 발송, 이미 보낸 알람은 제외해 중복 방지
