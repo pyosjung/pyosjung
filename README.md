@@ -13,7 +13,7 @@
 | **[Digital Twin](https://github.com/sleeping-6eauty/Digital-Twin-Project)**<br>2026.06 · 4인 · 팀장(PM) | UE5 차체 공정 디지털트윈 | 공정 흐름 로직 설계, UE5 로봇 애니메이션, MQTT 연동, 기능 통합 |
 
 ### FactoryEye
-<img width="1919" height="1079" alt="스크린샷 2026-12-02 180437" src="https://github.com/user-attachments/assets/a5578ce5-cbe9-4732-ae53-6f73bdc1b729" />
+<img width="1000" alt="FactoryEye - 알람 분석 메일" src="https://github.com/user-attachments/assets/a5578ce5-cbe9-4732-ae53-6f73bdc1b729" />
 
 `Spring Boot` `MyBatis` `MySQL` `Vue` `MQTT` `Node-RED` `Qdrant` `Gemini`
 
@@ -25,7 +25,7 @@
 **트러블슈팅** · Postman 테스트 중 통계 API 오류를 발견해 쿼리와 DB 컬럼 불일치를 추적·수정
 
 ### Auto BOM Inventory
-<img width="1919" height="868" alt="579060511-79d3051e-0430-4f71-b50f-03c98a7e2255" src="https://github.com/user-attachments/assets/8e4648fa-bf8f-47e9-8d8a-00b7e276b363" />
+<img width="1000" alt="Auto BOM Inventory - 자재 관리 페이지" src="https://github.com/user-attachments/assets/8e4648fa-bf8f-47e9-8d8a-00b7e276b363" />
 
 `Vue 3` `Spring Boot` `MyBatis` `MySQL`
 
@@ -36,7 +36,7 @@
 **트러블슈팅** · 재고 실사 결과를 반영할 수단이 없어 화면과 API를 입고·출고·조정으로 재설계했고, 테스트 중 조정 이력이 '출고'로 기록되는 오류를 발견해 저장 시점에 유형을 기록하도록 수정
 
 ### Digital Twin
-<img width="1113" height="588" alt="image" src="https://github.com/user-attachments/assets/1ef5656e-068d-44e8-86a4-870940f46cea" />
+<img width="1000" alt="Digital Twin - UE5 공장 모습 topview" src="https://github.com/user-attachments/assets/1ef5656e-068d-44e8-86a4-870940f46cea" />
 
 `Unreal Engine 5` `Blueprint` `MQTT` `Node-RED` `MySQL`
 
